@@ -1,4 +1,18 @@
-cat << 'END_README' > ~/nuclora5g-docker-lab/README.md
+# Proyecto Nuclora5G
+## Universidad de Oviedo - Cátedra Thin5G
+
+### Trabajo original desarrollado por Dan García Carrillo, Ignacio Rodriguez Larrad y Diego Arias Sal, como parte de un proyecto académico realizado en la Escuela Politécnica de Ingeniería de Gijón, Universidad de Oviedo, con la colaboración de la Cátedra Thin5G.
+
+<p align="center">
+  <img src="nuclora5G_logo.png" alt="Mi Logo" width="300">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.9%2B-blue?style=for-the-badge&logo=python">
+  <img src="https://img.shields.io/badge/LoRaWAN-IoT-green?style=for-the-badge&logo=wifi">
+  <img src="https://img.shields.io/badge/5G-IOT Integration-steelblue?style=for-the-badge&logo=globe">
+  <img src="https://img.shields.io/badge/Versión-1.0.0-brightgreen?style=for-the-badge">
+</p>
 # Nuclora5G Docker Lab — Núcleo 5G Normal vs. Integrado (5G-LoRaWAN)
 
 Laboratorio contenerizado para desplegar y comparar de forma independiente un **núcleo 5G Standalone normal** (OpenAirInterface) y un **núcleo 5G integrado con Nuclora5G**, sin máquinas virtuales y con pruebas tanto en laboratorio (bróker MQTT local) como con dispositivos LoRaWAN reales (TTN).
